@@ -6,6 +6,7 @@ wp-includes/
 wp-content/uploads/
 wp-content/cache/
 wp-content/upgrade/
+wp-content/uploads/wc-logs/
 
 # OS / IDE files
 *.log
