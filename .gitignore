@@ -1,0 +1,15 @@
+# WordPress core
+wp-admin/
+wp-includes/
+
+# Uploads & cache
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+
+# OS / IDE files
+*.log
+*.DS_Store
+*.idea/
+*.vscode/
+node_modules/
